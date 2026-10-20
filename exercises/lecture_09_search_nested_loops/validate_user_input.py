@@ -3,7 +3,7 @@
 
 while True:
     x = int(input("enter number: "))
-    if 0 < x < 10:
+    if 1 <= x <= 10:
         print("valid")
         break 
     else:

@@ -5,7 +5,7 @@
 a = [4, 24, 3, 4, 1, 4, 6, 6, 36, 63, 6, 8]
 x = int(input(": "))
 for i in range(len(a)):
-    if i == x:
+    if a[i] == x:
         print("found")
         break
 else:
